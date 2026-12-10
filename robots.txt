@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://paycheck-lab.dynv6.net/sitemap.xml
